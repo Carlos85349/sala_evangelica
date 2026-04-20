@@ -1,0 +1,788 @@
+/* ================================
+   ESTILOS GENERALES
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ================================
+   EFECTO HOVER EN ITEMS DEL NAVBAR
+================================ */
+.custom-navbar .nav-item {
+    transition: transform 0.25s ease;
+}
+
+.custom-navbar .nav-item:hover {
+    transform: scale(1.35); /* crecimiento sutil */
+}
+
+/* ================================
+   NAVBAR BOOTSTRAP PERSONALIZADO
+================================ */
+.custom-navbar {
+    background-color: #0b3d2e;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    padding: 12px 30px;
+}
+
+.custom-navbar .nav-link {
+    color: #ffffff;
+    font-weight: 500;
+    margin-left: 18px;
+    position: relative;
+}
+
+.custom-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #c9a227;
+    transition: width 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+.custom-navbar .navbar-brand {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* ================================
+   HEADER / NAVBAR
+================================ */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #0b3d2e;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+}
+
+.church-name {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* ================================
+   NAV
+================================ */
+.nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: #c9a227;
+    transition: width 0.3s ease;
+}
+
+.nav a:hover {
+    color: #c9a227;
+}
+
+.nav a:hover::after {
+    width: 100%;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://res.cloudinary.com/ddi2wy4z3/image/upload/v1776705257/IMG-20260420-WA0017_azo5ar.jpg") center/cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    animation: fadeInUp 1.6s ease forwards;
+}
+
+.verse {
+    font-size: 1.6rem;
+    font-style: italic;
+    color: white;
+    line-height: 1.8;
+    margin: 15px auto;
+    text-align: center;
+    max-width: 800px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* ================================
+   VERSÍCULO DIARIO ESTILIZADO
+================================ */
+.verse-daily {
+    background: linear-gradient(145deg, #fdf6e3, #ffffff);
+    border-left: 8px solid #2c3e50;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 15px;
+    max-width: 900px;
+    margin: 40px auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    font-family: 'Georgia', serif;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.verse-daily:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Versículo */
+.dailyVerses.bibleText {
+    font-size: 1.6rem;
+    font-style: italic;
+    color: #2c3e50;
+    line-height: 1.8;
+    margin: 15px auto;
+    text-align: center;
+    max-width: 800px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Referencia */
+.dailyVerses.bibleVerse a {
+    font-weight: bold;
+    color: #1a1a1a;
+    display: block;
+    margin: 10px auto 0;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+.dailyVerses.bibleVerse a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+/* ================================
+   BOTONES PROFESIONALES
+================================ */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #c9a227, #ffd700);
+    color: #0b3d2e;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 15px 30px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: linear-gradient(135deg, #b8921f, #e6c236);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* ================================
+   SECCIONES DE CONTENIDO
+================================ */
+.info {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.info h2 {
+    font-size: 2rem;
+    color: #0b3d2e;
+    margin-bottom: 20px;
+}
+
+.info p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* ================================
+   TARJETAS DE MINISTERIOS
+================================ */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px; /* separación entre tarjetas */
+    margin-top: 40px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 2px solid #e0e0e0; /* borde visible */
+    border-radius: 15px;
+    padding: 30px 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #0b3d2e;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 1.05rem;
+    color: #555;
+}
+
+/* Hover elegante */
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #c9a227;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+/* ================================
+   FONDOS PARA VALORES CRISTIANOS
+================================ */
+.valor-amor {
+    background: linear-gradient(135deg, #fdecea, #ffffff);
+}
+
+.valor-fe {
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+}
+
+.valor-oracion {
+    background: linear-gradient(135deg, #ede7f6, #ffffff);
+}
+
+.valor-santidad {
+    background: linear-gradient(135deg, #e8f5e9, #ffffff);
+}
+
+.valor-servicio {
+    background: linear-gradient(135deg, #fff8e1, #ffffff);
+}
+
+/* Ajuste de texto para fondos claros */
+.valor-amor h3,
+.valor-fe h3,
+.valor-oracion h3,
+.valor-santidad h3,
+.valor-servicio h3 {
+    color: #0b3d2e;
+}
+
+/* ================================
+   GALERÍA DE FOTOS
+================================ */
+.gallery-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.gallery-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+
+/* ================================
+   RESPONSIVE TARJETAS
+================================ */
+@media (max-width: 768px) {
+    .card {
+        padding: 25px 20px;
+    }
+}
+
+/* ================================
+   TABLA DE HORARIOS
+================================ */
+.table-container {
+    overflow-x: auto;
+    margin-top: 30px;
+}
+
+.schedule-table {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.schedule-table thead {
+    background-color: #0b3d2e;
+    color: #ffffff;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 18px;
+}
+
+.schedule-table th {
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.schedule-table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.schedule-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.schedule-table tbody tr:hover {
+    background-color: #f4f6f8;
+}
+
+.schedule-table .day {
+    font-weight: bold;
+    color: #0b3d2e;
+    text-align: center;
+    vertical-align: middle;
+    width: 25%;
+}
+
+/* ================================
+   LINEAS EN TABLA DE HORARIOS
+================================ */
+.schedule-table th,
+.schedule-table td {
+    border-right: 1px solid #e0e0e0;
+}
+
+/* Quitar línea del último campo */
+.schedule-table th:last-child,
+.schedule-table td:last-child {
+    border-right: none;
+}
+
+/* Línea horizontal suave */
+.schedule-table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Quitar última línea horizontal */
+.schedule-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* ================================
+   BOTONES DE CONTACTO
+================================ */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.contact-buttons img {
+    width: 28px;
+    height: 28px;
+}
+
+/* WhatsApp */
+#btnWhatsApp {
+    background: linear-gradient(135deg, #25d366, #1ebe5d);
+    color: #fff;
+}
+
+#btnWhatsApp:hover {
+    background: linear-gradient(135deg, #1ebe5d, #17a84b);
+}
+
+/* Correo */
+#btnCorreo {
+    background: linear-gradient(135deg, #1e88e5, #42a5f5);
+    color: #fff;
+}
+
+#btnCorreo:hover {
+    background: linear-gradient(135deg, #1976d2, #1e88e5);
+}
+
+/* ================================
+   GOOGLE MAPS
+================================ */
+.map-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    margin-top: 30px;
+}
+
+.map-container iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ================================
+   FOOTER
+================================ */
+.footer {
+    background-color: #0b3d2e;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+/* ================================
+   SOCIAL MEDIA BUTTONS (GLOBAL)
+================================ */
+.social-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+/* Funciona para <a> y <button> */
+.social-btn {
+    position: relative;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+    text-decoration: none;
+    color: #000000;
+    font-weight: 600;
+
+    transition: all 0.4s ease;
+}
+
+/* Texto oculto */
+.social-btn span {
+    position: absolute;
+    opacity: 0;
+    white-space: nowrap;
+    transition: all 0.4s ease;
+    font-size: 0.95rem;
+}
+
+/* Hover animado */
+.social-btn:hover {
+    width: 165px;
+    border-radius: 30px;
+    justify-content: flex-start;
+    padding-left: 18px;
+}
+
+/* Mostrar texto */
+.social-btn:hover span {
+    opacity: 1;
+    margin-left: 40px;
+}
+
+/* ================================
+   COLORES
+================================ */
+.social-btn.facebook {
+    background: #1877f2;
+}
+
+.social-btn.instagram {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+.social-btn.youtube {
+    background: #ff0000;
+}
+
+.social-btn.whatsapp {
+    background: #25d366;
+}
+
+.social-btn.gmail {
+    background: #ea4335;
+}
+
+/* ================================
+   ÍCONOS
+================================ */
+.social-btn::before {
+    content: "";
+    width: 25px;
+    height: 25px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Facebook */
+.social-btn.facebook::before {
+    background-image: url("../img/facebook.svg");
+}
+
+/* Instagram */
+.social-btn.instagram::before {
+    background-image: url("../img/instagram.svg");
+}
+
+/* YouTube */
+.social-btn.youtube::before {
+    background-image: url("../img/youtube.svg");
+}
+
+/* WhatsApp */
+.social-btn.whatsapp::before {
+    background-image: url("../img/whatsapp.svg");
+}
+
+/* Gmail */
+.social-btn.gmail::before {
+    background-image: url("../img/gmail.svg");
+}
+
+/* ================================
+   ACCESIBILIDAD Y FINES TÉCNICOS
+================================ */
+.social-btn:focus {
+    outline: none;
+}
+
+.social-btn:active {
+    transform: scale(0.95);
+}
+
+/* ================================
+   SLIDER AUTO – INFINITO
+================================ */
+.slider-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider {
+    display: flex;
+    width: 100%;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+.slider img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 450px;
+
+    object-fit: contain; /* no se corta en PC */
+    scroll-snap-align: center;
+
+    background: #000;
+    border-radius: 80px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .slider img {
+        height: auto;
+    }
+}
+
+/* ================================
+   WRAPPER DEL SLIDER
+================================ */
+.slider-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ================================
+   BOTONES DE FLECHA
+================================ */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    border: none;
+
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    font-size: 1.8rem;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.slider-btn:hover {
+    background: rgba(0,0,0,0.85);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.slider-btn.prev {
+    left: 10px;
+}
+
+.slider-btn.next {
+    right: 10px;
+}
+
+/* Ocultar flechas en móvil (opcional) */
+@media (max-width: 768px) {
+    .slider-btn {
+        display: none;
+    }
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .slider img {
+        flex: 0 0 95%;
+        max-width: 95%;
+        height: 300px;
+    }
+}
+
+/* ================================
+   ANIMACIONES
+================================ */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .nav {
+        margin-top: 10px;
+    }
+
+    .nav a {
+        margin: 10px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .contact-buttons .btn {
+        width: 80%;
+        padding: 15px 0;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 14px;
+        font-size: 0.95rem;
+    }
+}
